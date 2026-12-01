@@ -1,4 +1,5 @@
-# Importamos la librería:
+# Importamos gradio para crear la interfaz de usuario y 
+# spaces para desplegar la aplicación en Hugging Face Spaces:
 import gradio as gr
 import spaces
 
