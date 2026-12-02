@@ -16,9 +16,6 @@ def calcular_edad(fecha_nac: date) -> int:
     return edad
 
 def analizar_sentimiento(texto):
-    if not texto or not texto.strip():
-        return "Por favor, ingresa un texto para analizar el sentimiento."
-
     # Cargar el modelo de análisis de sentimientos en español
     # analizador = pipeline(model="jobanpreet123/sentiment-spanish")
     analizador = pipeline(model="VerificadoProfesional/SaBERT-Spanish-Sentiment-Analysis")
@@ -85,13 +82,12 @@ with tab2:
     )
     st.title("📝 Analizador de Sentimientos")
     st.markdown(
-        "Ingresa un texto para analizar el sentimiento expresado en él."
+        "Ingresa una frase corta que resuma cómo te sentiste en tu último cumpleaños."
     )
 
     # Formulario de entrada
     with st.form("formulario_sentimiento"):
         texto = st.text_area(
-            "Texto para analizar",
             placeholder="Ej. Me sentí muy feliz.",
             max_chars=500,
             height=150,
@@ -104,7 +100,7 @@ with tab2:
     # Respuesta de la app
     if enviar_sentimiento:
         if not texto.strip():
-            st.warning("Por favor, ingresa un texto para analizar.")
+            st.warning("Por favor, ingresa una frase para analizar...")
         else:
             analisis = analizar_sentimiento(texto)
             st.success(analisis)
