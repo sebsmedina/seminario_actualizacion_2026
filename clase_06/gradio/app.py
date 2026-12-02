@@ -35,8 +35,8 @@ def analizar_sentimiento(texto):
         return "Por favor, ingresa un texto para analizar el sentimiento."
 
     # Cargar el modelo de análisis de sentimientos en español
-    analizador = pipeline(model="jobanpreet123/sentiment-spanish")
-    
+    analizador = pipeline(model="VerificadoProfesional/SaBERT-Spanish-Sentiment-Analysis")
+
     # Analizar el sentimiento del texto
     resultado = analizador(texto)
     
