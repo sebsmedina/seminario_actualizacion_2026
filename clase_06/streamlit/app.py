@@ -87,7 +87,7 @@ with tab2:
 
     # Formulario de entrada
     with st.form("formulario_sentimiento"):
-        texto = st.text_area(
+        texto = st.text_area("",
             placeholder="Ej. Me sentí muy feliz.",
             max_chars=500,
             height=150,
