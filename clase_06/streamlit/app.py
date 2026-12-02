@@ -2,9 +2,9 @@ import streamlit as st
 from datetime import date
 from transformers import pipeline
 
-# @st.cache_resource
-# def cargar_analizador():
-#     return pipeline(model="jobanpreet123/sentiment-spanish")
+@st.cache_resource
+def cargar_analizador():
+    return pipeline(model="jobanpreet123/sentiment-spanish")
 
 # Función principal
 def calcular_edad(fecha_nac: date) -> int:
@@ -21,7 +21,7 @@ def analizar_sentimiento(texto):
 
     # Cargar el modelo de análisis de sentimientos en español
     # analizador = pipeline(model="jobanpreet123/sentiment-spanish")
-    analizador = pipeline(model="mrm8488/spanish-TinyBERT-betito-finetuned-xnli-es")
+    analizador = pipeline(model="VerificadoProfesional/SaBERT-Spanish-Sentiment-Analysis")
     # Analizar el sentimiento del texto
     resultado = analizador(texto)
     
