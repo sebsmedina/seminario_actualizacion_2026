@@ -47,6 +47,26 @@ python app.py
 │       └── streamlit/
 │               ├── app.py
 │               └── README.md
+├── Clase_06/
+│       ├── gradio/
+│       │       ├── app.py
+│       │       ├── requirements.txt
+│       │       └── README.md  
+│       ├── streamlit/
+│       │       ├── app.py
+│       │       ├── requirements.txt
+│       │       └── README.md
+│       └── README.md
+├── Clase_08/
+│       └── README.md
+├── Clase_09/
+│       └── README.md
+├── Clase_10/
+│       ├── Notebook_Camino_Entrenamiento.ipynb
+│       ├── requirements.txt
+│       └── README.md
+├── Clase_12/
+│       └── README.md
 ├── .gitattributes
 ├── .gitignore
 ├── index.html
