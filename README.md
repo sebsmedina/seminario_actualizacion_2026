@@ -2,7 +2,7 @@
 
 ### 📋 Descripción del Proyecto
 
-Este repositorio reúne la cursada de la materia "Seminario de Actualización" en el 2do cuatrimestre del año 2026, donde se explora el desarrollo de una aplicación basada en un modelo de Machine Learning, desde la preparación de datos hasta su puesta en línea como servicio accesible públicamente.
+Este repositorio reúne la cursada de la materia "Seminario de Actualización" en el 2do cuatrimestre del año 2026, donde se explora el desarrollo de aplicaciones basadas en modelos de Machine Learning, desde la preparación de datos hasta su puesta en línea como servicio accesible públicamente.
 
 ### 🎯 Objetivo final
 
@@ -34,19 +34,24 @@ python app.py
 ```text
 ├── Clase_02/
 │       ├── app.py
+│       ├── requirements.txt
 │       └── README.md
 ├── Clase_03/
 │       └── README.md
 ├── Clase_04/
 │       ├── app.py
+│       ├── requirements.txt
 │       └── README.md
 ├── Clase_05/
 │       ├── gradio/
+│       │       ├── .gradio
 │       │       ├── app.py
 │       │       └── README.md  
-│       └── streamlit/
-│               ├── app.py
-│               └── README.md
+│       ├── streamlit/
+│       │       ├── app.py
+│       │       ├── requirements.txt
+│       │       └── README.md
+│       └── README.md
 ├── Clase_06/
 │       ├── gradio/
 │       │       ├── app.py
@@ -67,6 +72,28 @@ python app.py
 │       └── README.md
 ├── Clase_12/
 │       └── README.md
+├── TP_Final/
+│       ├── app/
+│       │    ├── backend/
+│       │    │      ├── modelos/
+│       │    │      │       └── modelo.joblib
+│       │    │      ├── rutas/
+│       │    │      │     └── prediccion.py
+│       │    │      ├── main.py
+│       │    │      ├── prediccion.py
+│       │    │      └── requirements.txt
+│       │    └── frontend/
+│       │           ├── cliente.js
+│       │           ├── index.html
+│       │           ├── README.md
+│       │           ├── requirements.txt
+│       │           ├── TP_Medina_Angel_Sebastian.pdf
+│       │           ├── TP_Medina_Angel_Sebastian.pptx
+│       │           └── TP_Medina_Angel_Sebastian.ipynb
+│       └── notebook/
+│              ├── modelo/
+│              │     └── modelo.joblib
+│              └── entrenamiento.ipynb
 ├── .gitattributes
 ├── .gitignore
 ├── index.html
