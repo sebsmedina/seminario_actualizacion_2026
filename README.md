@@ -72,6 +72,13 @@ python app.py
 │       └── README.md
 ├── Clase_12/
 │       └── README.md
+├── TP_Integrador/
+│           ├── .gradio/
+│           ├── app.py
+│           ├── README.md
+│           ├── TP_Medina_Angel_Sebastian.pdf
+│           ├── TP_Medina_Angel_Sebastian.pptx
+│           └── TP_Medina_AngelS.ipynb
 ├── TP_Final/
 │       ├── app/
 │       │    ├── backend/
